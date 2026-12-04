@@ -8,6 +8,10 @@ A Plotly Dash app tracking the macro drivers of Australian credit risk: the RBA 
 
 **Manual data (no free feed):** Cotality home values and the RBA Financial Stability Review cash-flow shortfall estimate. Update `data/manual/` when new releases come out. Manual rows with a `replaced_by` value are hidden once that automated series is available.
 
+## Global labour and PMI log
+
+`data/global/` holds employment by broad sector (quarterly), headline employment and unemployment (monthly) and a hand-maintained headline PMI log for Australia, the G7 and the euro area. A separate weekly Action (`refresh-global.yml`) updates it, so a failure there never affects the dashboard refresh. Details: [docs/global_labour.md](docs/global_labour.md).
+
 ## Project layout
 
 ```

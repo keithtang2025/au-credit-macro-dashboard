@@ -139,6 +139,8 @@ def eurostat(dataset: str, params: list[tuple[str, str]]) -> pd.DataFrame:
 
 def jsonstat_to_frame(js: dict) -> pd.DataFrame:
     """Flatten a JSON-stat 2.0 dataset into one row per observation."""
+    if "id" not in js:
+        raise ValueError(f"Not a JSON-stat dataset: {str(js)[:300]}")
     ids, sizes = js["id"], js["size"]
     labels = []
     for dim in ids:
@@ -170,10 +172,17 @@ def euro_area_sectors(start_year: int) -> pd.DataFrame:
 
 
 def euro_area_unemployment(start_year: int) -> pd.DataFrame:
-    params = [("geo", EURO_AREA[0]), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT"),
-              ("sinceTimePeriod", f"{start_year}-01")]
-    df = eurostat("une_rt_m", params)
-    df["date"] = df["time"].map(lambda t: pd.Period(t, freq="M").end_time.normalize())
+    # Monthly period codes differ between Eurostat endpoints, so fetch all and filter here.
+    df = pd.DataFrame()
+    for geo in (EURO_AREA[0], "EA"):
+        params = [("geo", geo), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]
+        df = eurostat("une_rt_m", params)
+        if not df.empty:
+            break
+    if df.empty:
+        raise ValueError("une_rt_m returned no observations for EA20 or EA")
+    df["date"] = df["time"].map(lambda t: pd.Period(str(t).replace("M", "-"), freq="M").end_time.normalize())
+    df = df[df["date"].dt.year >= start_year]
     return pd.DataFrame({"date": df["date"], "country_code": EURO_AREA[0], "country": EURO_AREA[1],
                          "measure": "unemployment_rate_pct", "value": df["value"],
                          "seasonal_adjustment": "SA", "source": "Eurostat une_rt_m"})
@@ -247,3 +256,38 @@ def build_headline(start_year: int = 2010) -> tuple[pd.DataFrame, list[Fetch]]:
     df = pd.concat(parts, ignore_index=True).dropna(subset=["value"])
     df["date"] = pd.to_datetime(df["date"]).dt.date
     return df.sort_values(["country_code", "measure", "date"]).reset_index(drop=True), log
+
+
+# --------------------------------------------------------------------------
+# PMI (hand-maintained from S&P Global's free monthly releases)
+# --------------------------------------------------------------------------
+
+PMI_COLUMNS = ["month", "country_code", "country", "series", "value", "release", "source"]
+PMI_SERIES = {"manufacturing", "services", "composite"}
+
+
+def check_pmi(df: pd.DataFrame) -> list[str]:
+    """Return a list of problems in the PMI log (empty list = clean)."""
+    problems = []
+    if list(df.columns) != PMI_COLUMNS:
+        return [f"columns should be {PMI_COLUMNS}, got {list(df.columns)}"]
+    bad_series = set(df["series"]) - PMI_SERIES
+    if bad_series:
+        problems.append(f"unknown series: {sorted(bad_series)}")
+    if not df["release"].isin(["flash", "final"]).all():
+        problems.append("release must be 'flash' or 'final'")
+    if not pd.to_numeric(df["value"], errors="coerce").between(0, 100).all():
+        problems.append("every value must be a number between 0 and 100")
+    if not df["month"].astype(str).str.fullmatch(r"\d{4}-\d{2}").all():
+        problems.append("month must look like 2026-11")
+    dup = df[df.duplicated(["month", "country_code", "series", "release"], keep=False)]
+    if not dup.empty:
+        problems.append(f"duplicate rows: {dup[['month', 'country_code', 'series', 'release']].values.tolist()}")
+    return problems
+
+
+def latest_pmi(df: pd.DataFrame) -> pd.DataFrame:
+    """One value per month, country and series: the final where it exists, else the flash."""
+    order = df.assign(rank=df["release"].map({"final": 0, "flash": 1}))
+    return (order.sort_values("rank").drop_duplicates(["month", "country_code", "series"])
+            .drop(columns="rank").sort_values(["country_code", "series", "month"]))

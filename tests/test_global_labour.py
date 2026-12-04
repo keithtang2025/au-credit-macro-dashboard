@@ -38,3 +38,12 @@ def test_age_preference():
                        "classif1": ["AGE_YTHADULT_YGE16", "AGE_AGGREGATE_TOTAL", "AGE_YTHADULT_YGE15"]})
     out = pick_age_total(df)
     assert set(out["classif1"]) == {"AGE_YTHADULT_YGE16", "AGE_YTHADULT_YGE15"}
+
+
+def test_pmi_log_is_clean():
+    from pathlib import Path
+    from src.global_labour import check_pmi, latest_pmi
+    df = pd.read_csv(Path(__file__).resolve().parents[1] / "data" / "global" / "pmi_headline.csv", dtype={"month": str})
+    assert check_pmi(df) == []
+    best = latest_pmi(df)
+    assert not best.duplicated(["month", "country_code", "series"]).any()

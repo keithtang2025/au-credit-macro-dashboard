@@ -17,7 +17,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from src.global_labour import build_headline, build_sectors  # noqa: E402
+from src.global_labour import build_headline, build_sectors, check_pmi, latest_pmi  # noqa: E402
 
 OUT = ROOT / "data" / "global"
 
@@ -45,6 +45,21 @@ def main() -> int:
         missing = sorted(set(sectors["country"].unique()) ^ set(latest.index))
         if missing:
             lines.append(f"- No total row for: {missing}")
+    pmi_path = OUT / "pmi_headline.csv"
+    if pmi_path.exists():
+        pmi = pd.read_csv(pmi_path, dtype={"month": str})
+        problems = check_pmi(pmi)
+        lines += ["", "## PMI log (hand-maintained)", ""]
+        if problems:
+            lines += [f"- PROBLEM: {p}" for p in problems]
+        else:
+            best = latest_pmi(pmi)
+            latest = best.groupby("country")["month"].max()
+            flash = best[best["release"] == "flash"]
+            lines += [f"- {c}: latest month {m}" for c, m in latest.items()]
+            if not flash.empty:
+                lines.append(f"- Still flash, replace with finals: "
+                             f"{sorted(set(flash['country_code'] + ' ' + flash['month'] + ' ' + flash['series']))}")
     lines += ["", "Files written: " + (", ".join(written) if written else "none (kept previous files)")]
     (OUT / "source_report.md").write_text("\n".join(lines) + "\n")
 

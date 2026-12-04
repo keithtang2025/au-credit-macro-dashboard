@@ -1,0 +1,44 @@
+month,country_code,country,series,value,release,source
+2026-10,AUS,Australia,manufacturing,49.6,final,S&P Global Australia PMI (prior-month figure in Nov 2026 flash release)
+2026-10,AUS,Australia,services,48.5,final,S&P Global Australia PMI (prior-month figure in Nov 2026 flash release)
+2026-10,AUS,Australia,composite,48.2,final,S&P Global Australia PMI (prior-month figure in Nov 2026 flash release)
+2026-11,AUS,Australia,manufacturing,49.1,final,S&P Global Australia Manufacturing PMI final
+2026-11,AUS,Australia,services,46.2,flash,S&P Global Flash Australia PMI
+2026-11,AUS,Australia,composite,46.1,flash,S&P Global Flash Australia PMI
+2026-10,USA,United States,manufacturing,54.9,final,S&P Global US PMI (prior-month figure in Nov 2026 flash release)
+2026-10,USA,United States,services,56.1,final,S&P Global US PMI (prior-month figure in Nov 2026 flash release)
+2026-10,USA,United States,composite,55.9,final,S&P Global US PMI (prior-month figure in Nov 2026 flash release)
+2026-11,USA,United States,manufacturing,53.8,final,S&P Global US Manufacturing PMI final
+2026-11,USA,United States,services,54.7,flash,S&P Global Flash US PMI
+2026-11,USA,United States,composite,54.6,flash,S&P Global Flash US PMI
+2026-10,GBR,United Kingdom,manufacturing,52.8,final,S&P Global UK PMI (prior-month figure in Nov 2026 flash release)
+2026-10,GBR,United Kingdom,services,52.8,final,S&P Global UK PMI (prior-month figure in Nov 2026 flash release)
+2026-10,GBR,United Kingdom,composite,52.9,final,S&P Global UK PMI (prior-month figure in Nov 2026 flash release)
+2026-11,GBR,United Kingdom,manufacturing,52.7,flash,S&P Global Flash UK PMI
+2026-11,GBR,United Kingdom,services,52.0,flash,S&P Global Flash UK PMI
+2026-11,GBR,United Kingdom,composite,52.3,flash,S&P Global Flash UK PMI
+2026-10,EA20,Euro area (20),manufacturing,52.7,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
+2026-10,EA20,Euro area (20),services,51.4,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
+2026-10,EA20,Euro area (20),composite,51.7,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
+2026-11,EA20,Euro area (20),manufacturing,52.9,flash,HCOB Flash Eurozone PMI
+2026-11,EA20,Euro area (20),services,51.2,flash,HCOB Flash Eurozone PMI
+2026-11,EA20,Euro area (20),composite,51.7,flash,HCOB Flash Eurozone PMI
+2026-10,DEU,Germany,manufacturing,54.2,final,HCOB Germany PMI (prior-month figure in Nov 2026 flash release)
+2026-10,DEU,Germany,services,52.5,final,HCOB Germany PMI (prior-month figure in Nov 2026 flash release)
+2026-10,DEU,Germany,composite,53.4,final,HCOB Germany PMI (prior-month figure in Nov 2026 flash release)
+2026-11,DEU,Germany,manufacturing,55.0,flash,HCOB Flash Germany PMI
+2026-11,DEU,Germany,services,54.0,flash,HCOB Flash Germany PMI
+2026-11,DEU,Germany,composite,55.0,flash,HCOB Flash Germany PMI
+2026-10,FRA,France,manufacturing,49.5,final,HCOB France PMI (prior-month figure in Nov 2026 flash release)
+2026-10,FRA,France,services,46.2,final,HCOB France PMI (prior-month figure in Nov 2026 flash release)
+2026-10,FRA,France,composite,46.6,final,HCOB France PMI (prior-month figure in Nov 2026 flash release)
+2026-11,FRA,France,manufacturing,47.9,flash,HCOB Flash France PMI
+2026-11,FRA,France,services,46.6,flash,HCOB Flash France PMI
+2026-11,FRA,France,composite,46.2,flash,HCOB Flash France PMI
+2026-10,ITA,Italy,manufacturing,49.4,final,HCOB Italy Manufacturing PMI
+2026-10,JPN,Japan,manufacturing,53.3,final,S&P Global Japan PMI (prior-month figure in Nov 2026 flash release)
+2026-10,JPN,Japan,services,51.7,final,S&P Global Japan PMI (prior-month figure in Nov 2026 flash release)
+2026-10,JPN,Japan,composite,52.1,final,S&P Global Japan PMI (prior-month figure in Nov 2026 flash release)
+2026-11,JPN,Japan,manufacturing,53.6,final,S&P Global Japan Manufacturing PMI final
+2026-11,JPN,Japan,services,50.5,flash,S&P Global Flash Japan PMI
+2026-11,JPN,Japan,composite,51.5,flash,S&P Global Flash Japan PMI

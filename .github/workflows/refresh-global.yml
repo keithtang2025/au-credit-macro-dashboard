@@ -1,0 +1,39 @@
+name: Refresh global labour log
+
+on:
+  schedule:
+    # 21:43 UTC every Tuesday = 8:43am Wednesday Sydney (AEDT)
+    - cron: "43 21 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch ILOSTAT and Eurostat series
+        run: python scripts/refresh_global.py
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain data/global)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/global
+            git commit -m "data: refresh global labour log $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          else
+            echo "No changes"
+          fi

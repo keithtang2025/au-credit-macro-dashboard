@@ -1,4 +1,4 @@
-# Global labour sources, run 2026-12-04 13:16 UTC
+# Global labour sources, run 2026-12-04 13:18 UTC
 
 | Source | OK | Rows | Detail |
 |---|---|---|---|
@@ -6,7 +6,7 @@
 | Eurostat euro area employment by sector | yes | 793 | latest: 2026Q3 |
 | ILOSTAT EMP_TEMP_SEX_AGE_NB_M | yes | 797 | countries: ['AUS', 'CAN', 'JPN', 'USA']; latest: 2026M10 |
 | ILOSTAT UNE_DEAP_SEX_AGE_RT_M | yes | 1529 | countries: ['AUS', 'CAN', 'DEU', 'FRA', 'GBR', 'ITA', 'JPN', 'USA']; latest: 2026M10 |
-| Eurostat euro area unemployment rate | NO | 0 | ValueError('une_rt_m returned no observations for EA20 or EA') |
+| Eurostat euro area unemployment rate | NO | 0 | ValueError("une_rt_m [('geo', 'EA20'), ('s_adj', 'SA'), ('age', 'TOTAL'), ('sex', 'T'), ('unit', 'PC_ACT')]: no observations; une_rt_m [('geo', 'EA20'), ('s_adj', 'SA'), ('age', 'TOTAL'), ('sex', 'T')]: no observations; ei_lmhr_m [('geo', 'EA20'), ('s_adj', 'SA'), ('indic', 'LM-UN-T-TOT')]: no observations; une_rt_m [('geo', 'EA'), ('s_adj', 'SA'), ('age', 'TOTAL'), ('sex', 'T'), ('unit', 'PC_ACT' |
 
 ## Latest quarter by country (sector file)
 

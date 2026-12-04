@@ -133,7 +133,8 @@ def sector_from_ilo(ilo: pd.DataFrame) -> pd.DataFrame:
 
 def eurostat(dataset: str, params: list[tuple[str, str]]) -> pd.DataFrame:
     r = requests.get(EUROSTAT_URL.format(dataset=dataset), params=params, headers=HEADERS, timeout=TIMEOUT)
-    r.raise_for_status()
+    if r.status_code != 200:
+        raise ValueError(f"HTTP {r.status_code}: {r.text[:200]}")
     return jsonstat_to_frame(r.json())
 
 
@@ -172,15 +173,27 @@ def euro_area_sectors(start_year: int) -> pd.DataFrame:
 
 
 def euro_area_unemployment(start_year: int) -> pd.DataFrame:
-    # Monthly period codes differ between Eurostat endpoints, so fetch all and filter here.
-    df = pd.DataFrame()
-    for geo in (EURO_AREA[0], "EA"):
-        params = [("geo", geo), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]
-        df = eurostat("une_rt_m", params)
+    # Try the main dataset, then the euro indicators table; record why each attempt failed.
+    attempts = [
+        ("une_rt_m", [("geo", "EA20"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]),
+        ("une_rt_m", [("geo", "EA20"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T")]),
+        ("ei_lmhr_m", [("geo", "EA20"), ("s_adj", "SA"), ("indic", "LM-UN-T-TOT")]),
+        ("une_rt_m", [("geo", "EA"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]),
+    ]
+    notes, df = [], pd.DataFrame()
+    for dataset, params in attempts:
+        try:
+            df = eurostat(dataset, params)
+        except Exception as e:  # noqa: BLE001
+            notes.append(f"{dataset} {params}: {repr(e)[:200]}")
+            continue
+        if "unit" in df.columns:
+            df = df[df["unit"].astype(str).str.startswith("PC_ACT")]
         if not df.empty:
             break
+        notes.append(f"{dataset} {params}: no observations")
     if df.empty:
-        raise ValueError("une_rt_m returned no observations for EA20 or EA")
+        raise ValueError("; ".join(notes))
     df["date"] = df["time"].map(lambda t: pd.Period(str(t).replace("M", "-"), freq="M").end_time.normalize())
     df = df[df["date"].dt.year >= start_year]
     return pd.DataFrame({"date": df["date"], "country_code": EURO_AREA[0], "country": EURO_AREA[1],

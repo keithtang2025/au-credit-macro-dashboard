@@ -49,7 +49,27 @@ SECTORS = [
     ("R-U", "Arts, recreation and other services", ["R", "S", "T", "U"]),
     ("TOTAL", "Total employment", None),
 ]
-SECTOR_NAMES = {code: name for code, name, _ in SECTORS}
+# Two coarser service groups that every country has, including Australia and Canada,
+# which ILOSTAT only publishes in its aggregate groups.
+COARSE = [
+    ("G-N", "Market services (trade to admin services, G-N)", ["G-I", "J", "K", "L", "M_N"]),
+    ("O-U", "Public, education, health and other services (O-U)", ["O-Q", "R-U"]),
+]
+SECTOR_NAMES = {code: name for code, name, _ in SECTORS} | {code: name for code, name, _ in COARSE}
+LEVEL = {code: "A10" for code, _, _ in SECTORS} | {"G-N": "coarse", "O-U": "coarse"}
+for code in ("A", "B-E", "C", "F", "TOTAL"):
+    LEVEL[code] = "both"
+
+# ILOSTAT aggregate groups -> sector codes (used where ISIC sections are not published)
+ILO_AGGREGATE = {
+    "ECO_AGGREGATE_AGR": ["A"],
+    "ECO_AGGREGATE_MAN": ["C", "B-E"],
+    "ECO_AGGREGATE_MEL": ["B-E"],
+    "ECO_AGGREGATE_CON": ["F"],
+    "ECO_AGGREGATE_MKT": ["G-N"],
+    "ECO_AGGREGATE_PUB": ["O-U"],
+    "ECO_AGGREGATE_TOTAL": ["TOTAL"],
+}
 
 ILO_URL = "https://rplumber.ilo.org/data/indicator/"
 EUROSTAT_URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{dataset}"
@@ -123,11 +143,27 @@ def sector_from_ilo(ilo: pd.DataFrame) -> pd.DataFrame:
         part = part.assign(sector_code=code)
         out.append(part)
     res = pd.concat(out, ignore_index=True)
+    res = res[res["ref_area"].isin(df["ref_area"].unique()) | (res["sector_code"] == "TOTAL")]
+    # countries with no ISIC sections: use ILOSTAT's aggregate groups instead
+    isic_areas = set(df["ref_area"].unique())
+    agg = ilo[ilo["classif1"].astype(str).isin(ILO_AGGREGATE) & ~ilo["ref_area"].isin(isic_areas)]
+    if not agg.empty:
+        rows = [(r.ref_area, r.time, code, r.obs_value, r.classif1)
+                for r in agg.itertuples() for code in ILO_AGGREGATE[r.classif1]]
+        a = pd.DataFrame(rows, columns=["ref_area", "time", "sector_code", "obs_value", "classif1"])
+        need = {"B-E": 2}
+        n = a.groupby(["ref_area", "time", "sector_code"])["classif1"].nunique().rename("n").reset_index()
+        a = a.groupby(["ref_area", "time", "sector_code"], as_index=False)["obs_value"].sum(min_count=1)
+        a = a.merge(n, on=["ref_area", "time", "sector_code"])
+        a = a[a.apply(lambda r: r["n"] >= need.get(r["sector_code"], 1), axis=1)].drop(columns="n")
+        res = pd.concat([res[~res["ref_area"].isin(a["ref_area"].unique())], a], ignore_index=True)
     res["date"] = res["time"].map(ilo_period_to_date)
     res["country_code"] = res["ref_area"]
     res["country"] = res["ref_area"].map(COUNTRIES)
     res["employed_thousands"] = res["obs_value"].round(1)
     res["source"] = "ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)"
+    res.loc[~res["ref_area"].isin(isic_areas), "source"] = (
+        "ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published)")
     return res
 
 
@@ -228,16 +264,36 @@ def build_sectors(start_year: int = 2010) -> tuple[pd.DataFrame, list[Fetch]]:
     if not parts:
         return pd.DataFrame(), log
     df = pd.concat(parts, ignore_index=True)
+    df = add_coarse(df)
     df["period"] = df["time"].astype(str)
     df["sector"] = df["sector_code"].map(SECTOR_NAMES)
     df = df.dropna(subset=["employed_thousands"])
-    df = df[["date", "period", "country_code", "country", "sector_code", "sector", "employed_thousands", "source"]]
+    df["level"] = df["sector_code"].map(LEVEL)
+    df = df[["date", "period", "country_code", "country", "level", "sector_code", "sector",
+             "employed_thousands", "source"]]
     df = df.sort_values(["country_code", "sector_code", "date"]).reset_index(drop=True)
     # year-on-year change, by country and sector
     df["yoy_change_pct"] = (df.groupby(["country_code", "sector_code"])["employed_thousands"]
                             .pct_change(4, fill_method=None) * 100).round(2)
     df["date"] = pd.to_datetime(df["date"]).dt.date
     return df, log
+
+
+def add_coarse(df: pd.DataFrame) -> pd.DataFrame:
+    """Add the G-N and O-U groups from A10 rows wherever every part is present."""
+    extra = []
+    keys = ["country_code", "time"]
+    for code, _, parts in COARSE:
+        have = df[df["sector_code"].isin(parts)]
+        g = have.groupby(keys).agg(employed_thousands=("employed_thousands", "sum"),
+                                   n=("sector_code", "nunique"), date=("date", "first"),
+                                   country=("country", "first"), source=("source", "first"))
+        g = g[g["n"] == len(parts)].drop(columns="n").reset_index()
+        already = df[df["sector_code"] == code][keys]
+        g = g.merge(already, on=keys, how="left", indicator=True)
+        g = g[g["_merge"] == "left_only"].drop(columns="_merge")
+        extra.append(g.assign(sector_code=code))
+    return pd.concat([df] + extra, ignore_index=True)
 
 
 def pick_age_total(df: pd.DataFrame) -> pd.DataFrame:

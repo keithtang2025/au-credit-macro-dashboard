@@ -54,3 +54,23 @@ def test_pmi_log_is_clean():
     assert check_pmi(df) == []
     best = latest_pmi(df)
     assert not best.duplicated(["month", "country_code", "series"]).any()
+
+
+def test_aggregate_groups_for_countries_without_sections():
+    rows = [("AUS", "2024Q1", c, v) for c, v in [("ECO_AGGREGATE_AGR", 3.0), ("ECO_AGGREGATE_MAN", 9.0),
+            ("ECO_AGGREGATE_MEL", 4.0), ("ECO_AGGREGATE_CON", 12.0), ("ECO_AGGREGATE_MKT", 60.0),
+            ("ECO_AGGREGATE_PUB", 40.0), ("ECO_AGGREGATE_TOTAL", 128.0)]]
+    ilo = pd.DataFrame(rows, columns=["ref_area", "time", "classif1", "obs_value"])
+    out = sector_from_ilo(ilo).set_index("sector_code")["employed_thousands"]
+    assert out["B-E"] == 13 and out["C"] == 9 and out["G-N"] == 60 and out["O-U"] == 40 and out["TOTAL"] == 128
+    assert "J" not in out.index
+
+
+def test_coarse_groups_built_from_a10():
+    from src.global_labour import add_coarse
+    parts = ["G-I", "J", "K", "L", "M_N", "O-Q", "R-U"]
+    df = pd.DataFrame({"country_code": "USA", "time": "2024Q1", "date": pd.Timestamp("2024-03-31"),
+                       "country": "United States", "source": "x", "sector_code": parts,
+                       "employed_thousands": [10.0] * len(parts)})
+    out = add_coarse(df).set_index("sector_code")["employed_thousands"]
+    assert out["G-N"] == 50 and out["O-U"] == 20

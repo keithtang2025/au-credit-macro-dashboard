@@ -17,12 +17,12 @@ month,country_code,country,series,value,release,source
 2026-11,GBR,United Kingdom,manufacturing,52.7,flash,S&P Global Flash UK PMI
 2026-11,GBR,United Kingdom,services,52.0,flash,S&P Global Flash UK PMI
 2026-11,GBR,United Kingdom,composite,52.3,flash,S&P Global Flash UK PMI
-2026-10,EA21,Euro area (21, Bulgaria from 2026),manufacturing,52.7,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
-2026-10,EA21,Euro area (21, Bulgaria from 2026),services,51.4,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
-2026-10,EA21,Euro area (21, Bulgaria from 2026),composite,51.7,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
-2026-11,EA21,Euro area (21, Bulgaria from 2026),manufacturing,52.9,flash,HCOB Flash Eurozone PMI
-2026-11,EA21,Euro area (21, Bulgaria from 2026),services,51.2,flash,HCOB Flash Eurozone PMI
-2026-11,EA21,Euro area (21, Bulgaria from 2026),composite,51.7,flash,HCOB Flash Eurozone PMI
+2026-10,EA21,Euro area (21),manufacturing,52.7,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
+2026-10,EA21,Euro area (21),services,51.4,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
+2026-10,EA21,Euro area (21),composite,51.7,final,HCOB Eurozone PMI (prior-month figure in Nov 2026 flash release)
+2026-11,EA21,Euro area (21),manufacturing,52.9,flash,HCOB Flash Eurozone PMI
+2026-11,EA21,Euro area (21),services,51.2,flash,HCOB Flash Eurozone PMI
+2026-11,EA21,Euro area (21),composite,51.7,flash,HCOB Flash Eurozone PMI
 2026-10,DEU,Germany,manufacturing,54.2,final,HCOB Germany PMI (prior-month figure in Nov 2026 flash release)
 2026-10,DEU,Germany,services,52.5,final,HCOB Germany PMI (prior-month figure in Nov 2026 flash release)
 2026-10,DEU,Germany,composite,53.4,final,HCOB Germany PMI (prior-month figure in Nov 2026 flash release)

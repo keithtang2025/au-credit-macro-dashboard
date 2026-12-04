@@ -31,7 +31,7 @@ COUNTRIES = {
     "JPN": "Japan",
     "CAN": "Canada",
 }
-EURO_AREA = ("EA21", "Euro area (21, Bulgaria from 2026)")
+EURO_AREA = ("EA21", "Euro area (21)")
 
 # A10 broad sectors, keyed by Eurostat NACE code, with the ISIC Rev.4 sections in each.
 # Manufacturing (C) is shown inside Industry and also on its own line, as Eurostat does.

@@ -112,10 +112,14 @@ def sector_from_ilo(ilo: pd.DataFrame) -> pd.DataFrame:
         else:
             part = (df[df["section"].isin(sections)]
                     .groupby(["ref_area", "time"], as_index=False)["obs_value"].sum(min_count=1))
-            # a sector is only complete when every section in it is reported
-            n = df[df["section"].isin(sections)].groupby(["ref_area", "time"])["section"].nunique()
-            part = part.merge(n.rename("n").reset_index(), on=["ref_area", "time"])
-            part = part[part["n"] == len(sections)].drop(columns="n")
+            # a sector is only complete when every section in it is reported, except the
+            # tiny T (households as employers) and U (extraterritorial bodies) that many
+            # countries don't publish
+            required = [x for x in sections if x not in ("T", "U")]
+            n = (df[df["section"].isin(required)].groupby(["ref_area", "time"])["section"].nunique()
+                 .rename("n").reset_index())
+            part = part.merge(n, on=["ref_area", "time"])
+            part = part[part["n"] == len(required)].drop(columns="n")
         part = part.assign(sector_code=code)
         out.append(part)
     res = pd.concat(out, ignore_index=True)
@@ -208,8 +212,11 @@ def build_sectors(start_year: int = 2010) -> tuple[pd.DataFrame, list[Fetch]]:
     try:
         ilo = ilostat("EMP_TEMP_SEX_ECO_NB_Q", start_year)
         parts.append(sector_from_ilo(ilo))
+        codes = (ilo.assign(k=ilo["classif1"].astype(str).str.extract(r"^(ECO_[A-Z]+\d?)")[0])
+                 .groupby("ref_area")["k"].agg(lambda v: "/".join(sorted(set(v.dropna())))))
         log.append(Fetch("ILOSTAT quarterly employment by sector", True, len(ilo),
-                         f"countries: {sorted(ilo['ref_area'].unique())}; latest: {ilo['time'].max()}"))
+                         f"latest: {ilo['time'].max()}; classifications by country: "
+                         + "; ".join(f"{k} {v}" for k, v in codes.items())))
     except Exception as e:  # noqa: BLE001 - every failure goes into the report
         log.append(Fetch("ILOSTAT quarterly employment by sector", False, 0, repr(e)[:400]))
     try:

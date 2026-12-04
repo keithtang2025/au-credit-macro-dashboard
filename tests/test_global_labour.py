@@ -19,6 +19,13 @@ def test_sections_grouped_into_a10():
     assert len(out) == len(SECTORS)
 
 
+def test_missing_t_and_u_still_counts():
+    rows = [("JPN", "2024Q1", f"ECO_ISIC4_{s}", 10.0) for s in "ABCDEFGHIJKLMNOPQRS"]
+    ilo = pd.DataFrame(rows, columns=["ref_area", "time", "classif1", "obs_value"])
+    out = sector_from_ilo(ilo).set_index("sector_code")["employed_thousands"]
+    assert out["R-U"] == 20
+
+
 def test_incomplete_sector_is_dropped():
     ilo = pd.DataFrame([("AUS", "2024Q1", "ECO_ISIC4_M", 5.0)], columns=["ref_area", "time", "classif1", "obs_value"])
     assert "M_N" not in set(sector_from_ilo(ilo)["sector_code"])

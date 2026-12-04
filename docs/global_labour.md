@@ -34,7 +34,7 @@ C is a subset of B-E, so don't add both. A sector is left out for a quarter unle
 ## Sources and caveats
 
 - **ILOSTAT** (`EMP_TEMP_SEX_ECO_NB_Q`, `EMP_TEMP_SEX_AGE_NB_M`, `UNE_DEAP_SEX_AGE_RT_M`) for AU, US, UK, DE, FR, IT, JP and CA. These are labour force survey counts as ILOSTAT publishes them, often not seasonally adjusted, so compare like quarters (yoy) rather than quarter on quarter. ILOSTAT lags the national releases by one to two quarters.
-- **Eurostat** for the euro area: `namq_10_a10_e` (national accounts employment, seasonally and calendar adjusted) and `une_rt_m` (unemployment rate, SA). Euro area sector numbers are on a national accounts basis, so they are not exactly comparable with the survey-based country rows.
+- **Eurostat** for the euro area (code EA21: Bulgaria joined in January 2026, and the whole back series is on the 21-country basis): `namq_10_a10_e` (national accounts employment, seasonally and calendar adjusted) and `une_rt_m` (unemployment rate, SA). Euro area sector numbers are on a national accounts basis, so they are not exactly comparable with the survey-based country rows.
 - **PMI** is S&P Global's data. Headlines are free in its monthly press releases, but its terms restrict redistributing the data. This repository is public, so consider moving `pmi_headline.csv` somewhere private if the log grows.
 
 ## Monthly PMI routine

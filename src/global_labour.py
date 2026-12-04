@@ -4,7 +4,7 @@ Sources (both free, no API key):
   * ILOSTAT (International Labour Organization) bulk API: quarterly employment by
     ISIC Rev.4 section, and monthly employment and unemployment rate, for AU, US,
     UK, DE, FR, IT, JP and CA.
-  * Eurostat: euro area (EA20) quarterly employment by A10 industry group from the
+  * Eurostat: euro area (EA21 from 2026, when Bulgaria joined) quarterly employment by A10 industry group from the
     national accounts, and the monthly unemployment rate.
 
 ISIC sections are grouped into the A10 broad sectors that Eurostat publishes, so
@@ -31,7 +31,7 @@ COUNTRIES = {
     "JPN": "Japan",
     "CAN": "Canada",
 }
-EURO_AREA = ("EA20", "Euro area (20)")
+EURO_AREA = ("EA21", "Euro area (21, Bulgaria from 2026)")
 
 # A10 broad sectors, keyed by Eurostat NACE code, with the ISIC Rev.4 sections in each.
 # Manufacturing (C) is shown inside Industry and also on its own line, as Eurostat does.
@@ -175,9 +175,7 @@ def euro_area_sectors(start_year: int) -> pd.DataFrame:
 def euro_area_unemployment(start_year: int) -> pd.DataFrame:
     # Try the main dataset, then the euro indicators table; record why each attempt failed.
     attempts = [
-        ("une_rt_m", [("geo", "EA20"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]),
-        ("une_rt_m", [("geo", "EA20"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T")]),
-        ("ei_lmhr_m", [("geo", "EA20"), ("s_adj", "SA"), ("indic", "LM-UN-T-TOT")]),
+        ("une_rt_m", [("geo", "EA21"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]),
         ("une_rt_m", [("geo", "EA"), ("s_adj", "SA"), ("age", "TOTAL"), ("sex", "T"), ("unit", "PC_ACT")]),
     ]
     notes, df = [], pd.DataFrame()

@@ -1,4 +1,4 @@
-# Global labour sources, run 2026-12-04 13:23 UTC
+# Global labour sources, run 2026-12-04 13:26 UTC
 
 | Source | OK | Rows | Detail |
 |---|---|---|---|
@@ -32,4 +32,4 @@
 - United States: latest month 2026-11
 - Still flash, replace with finals: ['AUS 2026-11 composite', 'AUS 2026-11 services', 'DEU 2026-11 composite', 'DEU 2026-11 manufacturing', 'DEU 2026-11 services', 'EA21 2026-11 composite', 'EA21 2026-11 manufacturing', 'EA21 2026-11 services', 'FRA 2026-11 composite', 'FRA 2026-11 manufacturing', 'FRA 2026-11 services', 'GBR 2026-11 composite', 'GBR 2026-11 manufacturing', 'GBR 2026-11 services', 'JPN 2026-11 composite', 'JPN 2026-11 services', 'USA 2026-11 composite', 'USA 2026-11 services']
 
-Files written: employment_by_sector.csv (5498 rows), labour_headline.csv (2528 rows)
+Files written: employment_by_sector.csv (7176 rows), labour_headline.csv (2528 rows)

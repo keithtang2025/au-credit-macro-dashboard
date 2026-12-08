@@ -31,6 +31,6 @@ apra_housing_pastdue: 'Loans 30-89 days past due' / 'Total credit oustanding' x1
 
 
 ## ASIC insolvency Series 1
-Workbook: https://download.asic.gov.au/media/ebdout5p/asic-insolvency-statistics-series-1-and-series-2-published-30-november-2026.xlsx
+Workbook: https://download.asic.gov.au/media/ylpf1g4d/asic-insolvency-statistics-series-1-and-series-2-published-7-december-2026.xlsx
 Sheets: Contents, 1, 1.1, C 1.1.1, C 1.1.2, 1.2, C 1.2, 1.3, C 1.3, 1.4.1, 1.4.2, 1.4.3, 2, 2.1, C 2.1.1, C 2.1.2, 2.2, C 2.2, 2.3, C 2.3, 2.4.1, 2.4.2, 2.4.3, Data set
-asic_insolvencies: Table 1 (sheet '1'): months x financial-year columns; partial month after data-to date 2026-11-15 dropped; 88 obs, latest 2026-10 = 1093
+asic_insolvencies: Table 1 (sheet '1'): months x financial-year columns; partial month after data-to date 2026-11-22 dropped; 88 obs, latest 2026-10 = 1094

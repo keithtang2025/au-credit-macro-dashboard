@@ -1478,3 +1478,5 @@ retrieved,series,period,value,change
 2026-12-04,gdp_yoy,2026-03-31,2.3,revised
 2026-12-04,gdp_yoy,2026-06-30,2.0,revised
 2026-12-04,gdp_yoy,2026-09-30,1.9,new
+2026-12-08,asic_insolvencies,2026-10-31,1094.0,revised
+2026-12-08,asic_insolvencies_12m,2026-10-31,14454.0,revised

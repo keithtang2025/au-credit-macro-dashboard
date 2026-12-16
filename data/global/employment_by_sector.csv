@@ -520,6 +520,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,both,A,"Agriculture, forestry and fishing",231.0,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.52
 2026-03-31,2026Q1,CAN,Canada,both,A,"Agriculture, forestry and fishing",219.1,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),2.05
 2026-06-30,2026Q2,CAN,Canada,both,A,"Agriculture, forestry and fishing",232.3,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.61
+2026-09-30,2026Q3,CAN,Canada,both,A,"Agriculture, forestry and fishing",229.4,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-3.37
 2010-03-31,2010Q1,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2144.5,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-06-30,2010Q2,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2207.3,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-09-30,2010Q3,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2257.3,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
@@ -586,6 +587,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2347.9,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.85
 2026-03-31,2026Q1,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2299.7,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-1.26
 2026-06-30,2026Q2,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2350.6,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.14
+2026-09-30,2026Q3,CAN,Canada,both,B-E,"Industry (mining, manufacturing, utilities)",2361.7,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-0.33
 2010-03-31,2010Q1,CAN,Canada,both,C,Manufacturing (part of industry),1695.5,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-06-30,2010Q2,CAN,Canada,both,C,Manufacturing (part of industry),1735.1,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-09-30,2010Q3,CAN,Canada,both,C,Manufacturing (part of industry),1768.0,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
@@ -652,6 +654,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,both,C,Manufacturing (part of industry),1837.7,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.27
 2026-03-31,2026Q1,CAN,Canada,both,C,Manufacturing (part of industry),1792.4,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-2.92
 2026-06-30,2026Q2,CAN,Canada,both,C,Manufacturing (part of industry),1831.8,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-0.69
+2026-09-30,2026Q3,CAN,Canada,both,C,Manufacturing (part of industry),1862.1,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.15
 2010-03-31,2010Q1,CAN,Canada,both,F,Construction,1104.5,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-06-30,2010Q2,CAN,Canada,both,F,Construction,1241.4,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-09-30,2010Q3,CAN,Canada,both,F,Construction,1324.6,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
@@ -718,6 +721,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,both,F,Construction,1624.8,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-0.41
 2026-03-31,2026Q1,CAN,Canada,both,F,Construction,1551.2,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-1.04
 2026-06-30,2026Q2,CAN,Canada,both,F,Construction,1643.5,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-0.51
+2026-09-30,2026Q3,CAN,Canada,both,F,Construction,1709.0,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.12
 2010-03-31,2010Q1,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",7113.8,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-06-30,2010Q2,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",7298.4,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-09-30,2010Q3,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",7375.6,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
@@ -784,6 +788,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",9052.8,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.02
 2026-03-31,2026Q1,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",8907.8,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-0.09
 2026-06-30,2026Q2,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",9069.3,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),-0.31
+2026-09-30,2026Q3,CAN,Canada,coarse,G-N,"Market services (trade to admin services, G-N)",9141.3,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.48
 2010-03-31,2010Q1,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",5872.2,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-06-30,2010Q2,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",6014.1,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-09-30,2010Q3,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",5969.6,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
@@ -850,6 +855,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",7843.4,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.94
 2026-03-31,2026Q1,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",7812.2,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.39
 2026-06-30,2026Q2,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",7966.3,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.56
+2026-09-30,2026Q3,CAN,Canada,coarse,O-U,"Public, education, health and other services (O-U)",7833.2,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.51
 2010-03-31,2010Q1,CAN,Canada,both,TOTAL,Total employment,16518.9,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-06-30,2010Q2,CAN,Canada,both,TOTAL,Total employment,17069.4,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
 2010-09-30,2010Q3,CAN,Canada,both,TOTAL,Total employment,17247.7,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),
@@ -916,6 +922,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,CAN,Canada,both,TOTAL,Total employment,21099.9,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),1.22
 2026-03-31,2026Q1,CAN,Canada,both,TOTAL,Total employment,20790.0,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.28
 2026-06-30,2026Q2,CAN,Canada,both,TOTAL,Total employment,21262.1,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.43
+2026-09-30,2026Q3,CAN,Canada,both,TOTAL,Total employment,21274.6,ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ILO aggregate groups; no A10 detail published),0.78
 2010-03-31,2010Q1,DEU,Germany,both,A,"Agriculture, forestry and fishing",647.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,both,A,"Agriculture, forestry and fishing",611.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,both,A,"Agriculture, forestry and fishing",625.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -978,6 +985,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,both,A,"Agriculture, forestry and fishing",470.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.29
 2026-03-31,2026Q1,DEU,Germany,both,A,"Agriculture, forestry and fishing",454.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.32
 2026-06-30,2026Q2,DEU,Germany,both,A,"Agriculture, forestry and fishing",466.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.57
+2026-09-30,2026Q3,DEU,Germany,both,A,"Agriculture, forestry and fishing",420.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-11.92
 2010-03-31,2010Q1,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8106.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8049.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8166.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1040,6 +1048,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8348.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.27
 2026-03-31,2026Q1,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8250.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.0
 2026-06-30,2026Q2,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8197.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.55
+2026-09-30,2026Q3,DEU,Germany,both,B-E,"Industry (mining, manufacturing, utilities)",8143.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.11
 2010-03-31,2010Q1,DEU,Germany,both,C,Manufacturing (part of industry),7518.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,both,C,Manufacturing (part of industry),7400.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,both,C,Manufacturing (part of industry),7506.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1102,6 +1111,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,both,C,Manufacturing (part of industry),7579.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.74
 2026-03-31,2026Q1,DEU,Germany,both,C,Manufacturing (part of industry),7489.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.43
 2026-06-30,2026Q2,DEU,Germany,both,C,Manufacturing (part of industry),7381.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.38
+2026-09-30,2026Q3,DEU,Germany,both,C,Manufacturing (part of industry),7303.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.28
 2010-03-31,2010Q1,DEU,Germany,both,F,Construction,2441.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,both,F,Construction,2404.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,both,F,Construction,2573.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1164,6 +1174,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,both,F,Construction,2662.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.47
 2026-03-31,2026Q1,DEU,Germany,both,F,Construction,2579.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.47
 2026-06-30,2026Q2,DEU,Germany,both,F,Construction,2539.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-6.1
+2026-09-30,2026Q3,DEU,Germany,both,F,Construction,2670.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.04
 2010-03-31,2010Q1,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8277.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8329.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8279.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1226,6 +1237,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8969.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.52
 2026-03-31,2026Q1,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8729.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.45
 2026-06-30,2026Q2,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8831.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.51
+2026-09-30,2026Q3,DEU,Germany,A10,G-I,"Trade, transport, accommodation and food",8924.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.96
 2010-03-31,2010Q1,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",14774.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",14930.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",14965.099999999999,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1288,6 +1300,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",16728.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.17
 2026-03-31,2026Q1,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",16560.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.58
 2026-06-30,2026Q2,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",16700.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.72
+2026-09-30,2026Q3,DEU,Germany,coarse,G-N,"Market services (trade to admin services, G-N)",16597.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.53
 2010-03-31,2010Q1,DEU,Germany,A10,J,Information and communication,1210.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,J,Information and communication,1199.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,J,Information and communication,1227.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1350,6 +1363,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,J,Information and communication,1633.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-6.66
 2026-03-31,2026Q1,DEU,Germany,A10,J,Information and communication,1695.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.3
 2026-06-30,2026Q2,DEU,Germany,A10,J,Information and communication,1676.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.44
+2026-09-30,2026Q3,DEU,Germany,A10,J,Information and communication,1627.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.76
 2010-03-31,2010Q1,DEU,Germany,A10,K,Financial and insurance,1362.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,K,Financial and insurance,1276.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,K,Financial and insurance,1306.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1412,6 +1426,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,K,Financial and insurance,1397.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.77
 2026-03-31,2026Q1,DEU,Germany,A10,K,Financial and insurance,1379.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",6.53
 2026-06-30,2026Q2,DEU,Germany,A10,K,Financial and insurance,1302.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.77
+2026-09-30,2026Q3,DEU,Germany,A10,K,Financial and insurance,1307.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.13
 2010-03-31,2010Q1,DEU,Germany,A10,L,Real estate,250.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,L,Real estate,241.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,L,Real estate,270.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1474,6 +1489,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,L,Real estate,386.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.43
 2026-03-31,2026Q1,DEU,Germany,A10,L,Real estate,390.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.96
 2026-06-30,2026Q2,DEU,Germany,A10,L,Real estate,388.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.23
+2026-09-30,2026Q3,DEU,Germany,A10,L,Real estate,367.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-7.41
 2010-03-31,2010Q1,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",3674.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",3884.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",3881.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1536,6 +1552,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",4342.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.73
 2026-03-31,2026Q1,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",4365.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.12
 2026-06-30,2026Q2,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",4501.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",4.25
+2026-09-30,2026Q3,DEU,Germany,A10,M_N,"Professional, scientific and administrative services",4371.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.19
 2010-03-31,2010Q1,DEU,Germany,A10,O-Q,"Public administration, education and health",9598.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,O-Q,"Public administration, education and health",9661.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,O-Q,"Public administration, education and health",9687.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1598,6 +1615,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,O-Q,"Public administration, education and health",12807.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.89
 2026-03-31,2026Q1,DEU,Germany,A10,O-Q,"Public administration, education and health",12658.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.81
 2026-06-30,2026Q2,DEU,Germany,A10,O-Q,"Public administration, education and health",12359.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.45
+2026-09-30,2026Q3,DEU,Germany,A10,O-Q,"Public administration, education and health",12655.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.68
 2010-03-31,2010Q1,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",11408.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",11498.699999999999,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",11560.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1660,6 +1678,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",14755.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.03
 2026-03-31,2026Q1,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",14544.699999999999,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.76
 2026-06-30,2026Q2,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",14253.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.65
+2026-09-30,2026Q3,DEU,Germany,coarse,O-U,"Public, education, health and other services (O-U)",14513.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.26
 2010-03-31,2010Q1,DEU,Germany,A10,R-U,"Arts, recreation and other services",1809.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,A10,R-U,"Arts, recreation and other services",1836.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,A10,R-U,"Arts, recreation and other services",1872.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1722,6 +1741,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,A10,R-U,"Arts, recreation and other services",1947.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.3
 2026-03-31,2026Q1,DEU,Germany,A10,R-U,"Arts, recreation and other services",1885.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.8
 2026-06-30,2026Q2,DEU,Germany,A10,R-U,"Arts, recreation and other services",1893.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.26
+2026-09-30,2026Q3,DEU,Germany,A10,R-U,"Arts, recreation and other services",1857.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-7.45
 2010-03-31,2010Q1,DEU,Germany,both,TOTAL,Total employment,37377.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,DEU,Germany,both,TOTAL,Total employment,37495.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,DEU,Germany,both,TOTAL,Total employment,37891.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -1784,6 +1804,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,DEU,Germany,both,TOTAL,Total employment,42974.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.22
 2026-03-31,2026Q1,DEU,Germany,both,TOTAL,Total employment,42397.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.06
 2026-06-30,2026Q2,DEU,Germany,both,TOTAL,Total employment,42168.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.35
+2026-09-30,2026Q3,DEU,Germany,both,TOTAL,Total employment,42353.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.47
 2010-03-31,2010Q1,EA21,Euro area (21),both,A,"Agriculture, forestry and fishing",6330.6,"Eurostat namq_10_a10_e (employment, domestic concept, seasonally and calendar adjusted)",
 2010-06-30,2010Q2,EA21,Euro area (21),both,A,"Agriculture, forestry and fishing",6244.8,"Eurostat namq_10_a10_e (employment, domestic concept, seasonally and calendar adjusted)",
 2010-09-30,2010Q3,EA21,Euro area (21),both,A,"Agriculture, forestry and fishing",6236.6,"Eurostat namq_10_a10_e (employment, domestic concept, seasonally and calendar adjusted)",
@@ -2786,7 +2807,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,both,A,"Agriculture, forestry and fishing",704.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.11
 2025-09-30,2025Q3,FRA,France,both,A,"Agriculture, forestry and fishing",687.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.85
 2025-12-31,2025Q4,FRA,France,both,A,"Agriculture, forestry and fishing",698.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",7.71
-2026-06-30,2026Q2,FRA,France,both,A,"Agriculture, forestry and fishing",705.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",8.8
+2026-03-31,2026Q1,FRA,France,both,A,"Agriculture, forestry and fishing",699.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",7.77
+2026-06-30,2026Q2,FRA,France,both,A,"Agriculture, forestry and fishing",705.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.2
+2026-09-30,2026Q3,FRA,France,both,A,"Agriculture, forestry and fishing",711.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.46
 2010-03-31,2010Q1,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3790.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3825.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3803.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -2851,7 +2874,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3808.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.1
 2025-09-30,2025Q3,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3884.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",5.45
 2025-12-31,2025Q4,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3768.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.42
-2026-06-30,2026Q2,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3816.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.89
+2026-03-31,2026Q1,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3770.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.34
+2026-06-30,2026Q2,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3816.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.21
+2026-09-30,2026Q3,FRA,France,both,B-E,"Industry (mining, manufacturing, utilities)",3850.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.87
 2010-03-31,2010Q1,FRA,France,both,C,Manufacturing (part of industry),3373.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,both,C,Manufacturing (part of industry),3398.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,both,C,Manufacturing (part of industry),3361.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -2916,7 +2941,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,both,C,Manufacturing (part of industry),3194.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.98
 2025-09-30,2025Q3,FRA,France,both,C,Manufacturing (part of industry),3296.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",5.31
 2025-12-31,2025Q4,FRA,France,both,C,Manufacturing (part of industry),3226.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.5
-2026-06-30,2026Q2,FRA,France,both,C,Manufacturing (part of industry),3243.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.86
+2026-03-31,2026Q1,FRA,France,both,C,Manufacturing (part of industry),3210.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.83
+2026-06-30,2026Q2,FRA,France,both,C,Manufacturing (part of industry),3243.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.53
+2026-09-30,2026Q3,FRA,France,both,C,Manufacturing (part of industry),3268.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.85
 2010-03-31,2010Q1,FRA,France,both,F,Construction,1838.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,both,F,Construction,1925.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,both,F,Construction,1896.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -2981,7 +3008,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,both,F,Construction,1965.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.26
 2025-09-30,2025Q3,FRA,France,both,F,Construction,1954.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.21
 2025-12-31,2025Q4,FRA,France,both,F,Construction,1994.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.36
-2026-06-30,2026Q2,FRA,France,both,F,Construction,2028.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",6.02
+2026-03-31,2026Q1,FRA,France,both,F,Construction,2019.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",5.56
+2026-06-30,2026Q2,FRA,France,both,F,Construction,2028.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.22
+2026-09-30,2026Q3,FRA,France,both,F,Construction,1974.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.03
 2010-03-31,2010Q1,FRA,France,A10,G-I,"Trade, transport, accommodation and food",5621.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,G-I,"Trade, transport, accommodation and food",5682.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,G-I,"Trade, transport, accommodation and food",5789.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3046,7 +3075,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6631.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.35
 2025-09-30,2025Q3,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6767.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.44
 2025-12-31,2025Q4,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6593.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",4.47
-2026-06-30,2026Q2,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6553.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.46
+2026-03-31,2026Q1,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6619.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.49
+2026-06-30,2026Q2,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6553.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.17
+2026-09-30,2026Q3,FRA,France,A10,G-I,"Trade, transport, accommodation and food",6634.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.98
 2010-03-31,2010Q1,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",9683.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",9743.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",9904.099999999999,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3111,7 +3142,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12504.900000000001,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",4.03
 2025-09-30,2025Q3,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12544.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.89
 2025-12-31,2025Q4,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12324.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.45
-2026-06-30,2026Q2,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12362.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.84
+2026-03-31,2026Q1,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12354.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.77
+2026-06-30,2026Q2,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12362.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.14
+2026-09-30,2026Q3,FRA,France,coarse,G-N,"Market services (trade to admin services, G-N)",12505.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.31
 2010-03-31,2010Q1,FRA,France,A10,J,Information and communication,750.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,J,Information and communication,719.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,J,Information and communication,734.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3176,7 +3209,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,J,Information and communication,1126.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",10.64
 2025-09-30,2025Q3,FRA,France,A10,J,Information and communication,1141.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",8.72
 2025-12-31,2025Q4,FRA,France,A10,J,Information and communication,1092.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.9
-2026-06-30,2026Q2,FRA,France,A10,J,Information and communication,1129.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.99
+2026-03-31,2026Q1,FRA,France,A10,J,Information and communication,1098.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.75
+2026-06-30,2026Q2,FRA,France,A10,J,Information and communication,1129.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.24
+2026-09-30,2026Q3,FRA,France,A10,J,Information and communication,1112.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.53
 2010-03-31,2010Q1,FRA,France,A10,K,Financial and insurance,863.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,K,Financial and insurance,866.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,K,Financial and insurance,858.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3241,7 +3276,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,K,Financial and insurance,1013.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",4.64
 2025-09-30,2025Q3,FRA,France,A10,K,Financial and insurance,1031.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.78
 2025-12-31,2025Q4,FRA,France,A10,K,Financial and insurance,997.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.35
-2026-06-30,2026Q2,FRA,France,A10,K,Financial and insurance,955.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.64
+2026-03-31,2026Q1,FRA,France,A10,K,Financial and insurance,988.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.76
+2026-06-30,2026Q2,FRA,France,A10,K,Financial and insurance,955.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-5.72
+2026-09-30,2026Q3,FRA,France,A10,K,Financial and insurance,1007.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.35
 2010-03-31,2010Q1,FRA,France,A10,L,Real estate,299.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,L,Real estate,306.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,L,Real estate,302.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3306,7 +3343,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,L,Real estate,398.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",10.25
 2025-09-30,2025Q3,FRA,France,A10,L,Real estate,375.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.7
 2025-12-31,2025Q4,FRA,France,A10,L,Real estate,387.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.77
-2026-06-30,2026Q2,FRA,France,A10,L,Real estate,373.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-8.46
+2026-03-31,2026Q1,FRA,France,A10,L,Real estate,379.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-7.11
+2026-06-30,2026Q2,FRA,France,A10,L,Real estate,373.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-6.37
+2026-09-30,2026Q3,FRA,France,A10,L,Real estate,369.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.47
 2010-03-31,2010Q1,FRA,France,A10,M_N,"Professional, scientific and administrative services",2148.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,M_N,"Professional, scientific and administrative services",2168.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,M_N,"Professional, scientific and administrative services",2219.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3371,7 +3410,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,M_N,"Professional, scientific and administrative services",3334.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.44
 2025-09-30,2025Q3,FRA,France,A10,M_N,"Professional, scientific and administrative services",3228.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.4
 2025-12-31,2025Q4,FRA,France,A10,M_N,"Professional, scientific and administrative services",3253.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.81
-2026-06-30,2026Q2,FRA,France,A10,M_N,"Professional, scientific and administrative services",3350.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.88
+2026-03-31,2026Q1,FRA,France,A10,M_N,"Professional, scientific and administrative services",3268.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.37
+2026-06-30,2026Q2,FRA,France,A10,M_N,"Professional, scientific and administrative services",3350.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.47
+2026-09-30,2026Q3,FRA,France,A10,M_N,"Professional, scientific and administrative services",3382.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",4.77
 2010-03-31,2010Q1,FRA,France,A10,O-Q,"Public administration, education and health",7689.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,O-Q,"Public administration, education and health",7707.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,O-Q,"Public administration, education and health",7707.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3436,7 +3477,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,O-Q,"Public administration, education and health",8477.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.41
 2025-09-30,2025Q3,FRA,France,A10,O-Q,"Public administration, education and health",8502.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.79
 2025-12-31,2025Q4,FRA,France,A10,O-Q,"Public administration, education and health",8582.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.39
-2026-06-30,2026Q2,FRA,France,A10,O-Q,"Public administration, education and health",8717.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.12
+2026-03-31,2026Q1,FRA,France,A10,O-Q,"Public administration, education and health",8650.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.34
+2026-06-30,2026Q2,FRA,France,A10,O-Q,"Public administration, education and health",8717.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.83
+2026-09-30,2026Q3,FRA,France,A10,O-Q,"Public administration, education and health",8671.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.99
 2010-03-31,2010Q1,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",9341.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",9379.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",9394.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3501,7 +3544,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10130.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.38
 2025-09-30,2025Q3,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10136.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.66
 2025-12-31,2025Q4,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10224.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.24
-2026-06-30,2026Q2,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10325.800000000001,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.88
+2026-03-31,2026Q1,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10254.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.18
+2026-06-30,2026Q2,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10325.800000000001,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.93
+2026-09-30,2026Q3,FRA,France,coarse,O-U,"Public, education, health and other services (O-U)",10234.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.97
 2010-03-31,2010Q1,FRA,France,A10,R-U,"Arts, recreation and other services",1651.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,A10,R-U,"Arts, recreation and other services",1672.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,A10,R-U,"Arts, recreation and other services",1687.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3566,7 +3611,9 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,FRA,France,A10,R-U,"Arts, recreation and other services",1652.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.2
 2025-09-30,2025Q3,FRA,France,A10,R-U,"Arts, recreation and other services",1633.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.02
 2025-12-31,2025Q4,FRA,France,A10,R-U,"Arts, recreation and other services",1642.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.43
-2026-06-30,2026Q2,FRA,France,A10,R-U,"Arts, recreation and other services",1608.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-5.33
+2026-03-31,2026Q1,FRA,France,A10,R-U,"Arts, recreation and other services",1603.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-5.63
+2026-06-30,2026Q2,FRA,France,A10,R-U,"Arts, recreation and other services",1608.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.67
+2026-09-30,2026Q3,FRA,France,A10,R-U,"Arts, recreation and other services",1562.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.34
 2010-03-31,2010Q1,FRA,France,both,TOTAL,Total employment,25505.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,FRA,France,both,TOTAL,Total employment,25750.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,FRA,France,both,TOTAL,Total employment,25895.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -3633,6 +3680,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,FRA,France,both,TOTAL,Total employment,29251.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.1
 2026-03-31,2026Q1,FRA,France,both,TOTAL,Total employment,29365.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.45
 2026-06-30,2026Q2,FRA,France,both,TOTAL,Total employment,29513.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.17
+2026-09-30,2026Q3,FRA,France,both,TOTAL,Total employment,29547.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.23
 2010-03-31,2010Q1,GBR,United Kingdom,both,A,"Agriculture, forestry and fishing",335.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,GBR,United Kingdom,both,A,"Agriculture, forestry and fishing",341.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,GBR,United Kingdom,both,A,"Agriculture, forestry and fishing",369.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -4621,6 +4669,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,both,A,"Agriculture, forestry and fishing",827.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.34
 2025-09-30,2025Q3,ITA,Italy,both,A,"Agriculture, forestry and fishing",855.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.13
 2025-12-31,2025Q4,ITA,Italy,both,A,"Agriculture, forestry and fishing",884.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.62
+2026-09-30,2026Q3,ITA,Italy,both,A,"Agriculture, forestry and fishing",846.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",9.55
 2010-03-31,2010Q1,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4558.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4554.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4542.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -4685,6 +4734,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4818.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.86
 2025-09-30,2025Q3,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4671.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.22
 2025-12-31,2025Q4,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4643.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.74
+2026-09-30,2026Q3,ITA,Italy,both,B-E,"Industry (mining, manufacturing, utilities)",4674.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.91
 2010-03-31,2010Q1,ITA,Italy,both,C,Manufacturing (part of industry),4198.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,both,C,Manufacturing (part of industry),4211.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,both,C,Manufacturing (part of industry),4182.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -4749,6 +4799,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,both,C,Manufacturing (part of industry),4397.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.69
 2025-09-30,2025Q3,ITA,Italy,both,C,Manufacturing (part of industry),4252.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.23
 2025-12-31,2025Q4,ITA,Italy,both,C,Manufacturing (part of industry),4245.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-3.51
+2026-09-30,2026Q3,ITA,Italy,both,C,Manufacturing (part of industry),4248.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.66
 2010-03-31,2010Q1,ITA,Italy,both,F,Construction,1907.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,both,F,Construction,1908.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,both,F,Construction,1869.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -4813,6 +4864,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,both,F,Construction,1669.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.99
 2025-09-30,2025Q3,ITA,Italy,both,F,Construction,1696.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",7.06
 2025-12-31,2025Q4,ITA,Italy,both,F,Construction,1726.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",5.25
+2026-09-30,2026Q3,ITA,Italy,both,F,Construction,1678.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.53
 2010-03-31,2010Q1,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",5480.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",5538.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",5578.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -4877,6 +4929,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",6130.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.15
 2025-09-30,2025Q3,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",6331.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.55
 2025-12-31,2025Q4,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",6110.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.64
+2026-09-30,2026Q3,ITA,Italy,A10,G-I,"Trade, transport, accommodation and food",6434.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",8.31
 2010-03-31,2010Q1,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",9066.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",9116.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",9097.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -4941,6 +4994,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",10277.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.35
 2025-09-30,2025Q3,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",10327.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.85
 2025-12-31,2025Q4,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",10161.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.42
+2026-09-30,2026Q3,ITA,Italy,coarse,G-N,"Market services (trade to admin services, G-N)",10574.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.5
 2010-03-31,2010Q1,ITA,Italy,A10,J,Information and communication,508.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,J,Information and communication,542.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,J,Information and communication,518.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5005,6 +5059,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,J,Information and communication,683.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-8.05
 2025-09-30,2025Q3,ITA,Italy,A10,J,Information and communication,683.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-9.1
 2025-12-31,2025Q4,ITA,Italy,A10,J,Information and communication,702.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-9.94
+2026-09-30,2026Q3,ITA,Italy,A10,J,Information and communication,678.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-12.23
 2010-03-31,2010Q1,ITA,Italy,A10,K,Financial and insurance,662.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,K,Financial and insurance,629.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,K,Financial and insurance,643.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5069,6 +5124,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,K,Financial and insurance,600.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-8.23
 2025-09-30,2025Q3,ITA,Italy,A10,K,Financial and insurance,552.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.59
 2025-12-31,2025Q4,ITA,Italy,A10,K,Financial and insurance,549.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-4.32
+2026-09-30,2026Q3,ITA,Italy,A10,K,Financial and insurance,605.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.23
 2010-03-31,2010Q1,ITA,Italy,A10,L,Real estate,134.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,L,Real estate,141.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,L,Real estate,138.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5133,6 +5189,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,L,Real estate,161.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",17.48
 2025-09-30,2025Q3,ITA,Italy,A10,L,Real estate,136.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",6.64
 2025-12-31,2025Q4,ITA,Italy,A10,L,Real estate,153.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",12.03
+2026-09-30,2026Q3,ITA,Italy,A10,L,Real estate,125.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-20.83
 2010-03-31,2010Q1,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2279.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2264.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2219.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5197,6 +5254,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2701.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.73
 2025-09-30,2025Q3,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2623.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.38
 2025-12-31,2025Q4,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2644.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",3.49
+2026-09-30,2026Q3,ITA,Italy,A10,M_N,"Professional, scientific and administrative services",2730.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.35
 2010-03-31,2010Q1,ITA,Italy,A10,O-Q,"Public administration, education and health",4561.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,O-Q,"Public administration, education and health",4607.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,O-Q,"Public administration, education and health",4544.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5261,6 +5319,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,O-Q,"Public administration, education and health",4897.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.68
 2025-09-30,2025Q3,ITA,Italy,A10,O-Q,"Public administration, education and health",4807.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.27
 2025-12-31,2025Q4,ITA,Italy,A10,O-Q,"Public administration, education and health",4936.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.85
+2026-09-30,2026Q3,ITA,Italy,A10,O-Q,"Public administration, education and health",4850.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-2.25
 2010-03-31,2010Q1,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6107.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6215.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6077.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5325,6 +5384,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6609.700000000001,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.75
 2025-09-30,2025Q3,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6571.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.78
 2025-12-31,2025Q4,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6652.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.68
+2026-09-30,2026Q3,ITA,Italy,coarse,O-U,"Public, education, health and other services (O-U)",6567.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-1.02
 2010-03-31,2010Q1,ITA,Italy,A10,R-U,"Arts, recreation and other services",1545.5,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,A10,R-U,"Arts, recreation and other services",1608.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,A10,R-U,"Arts, recreation and other services",1532.8,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5389,6 +5449,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-06-30,2025Q2,ITA,Italy,A10,R-U,"Arts, recreation and other services",1712.1,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.95
 2025-09-30,2025Q3,ITA,Italy,A10,R-U,"Arts, recreation and other services",1764.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",-0.54
 2025-12-31,2025Q4,ITA,Italy,A10,R-U,"Arts, recreation and other services",1716.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.18
+2026-09-30,2026Q3,ITA,Italy,A10,R-U,"Arts, recreation and other services",1717.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",2.62
 2010-03-31,2010Q1,ITA,Italy,both,TOTAL,Total employment,22419.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,ITA,Italy,both,TOTAL,Total employment,22656.6,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,ITA,Italy,both,TOTAL,Total employment,22449.9,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
@@ -5455,6 +5516,7 @@ date,period,country_code,country,level,sector_code,sector,employed_thousands,sou
 2025-12-31,2025Q4,ITA,Italy,both,TOTAL,Total employment,24068.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.37
 2026-03-31,2026Q1,ITA,Italy,both,TOTAL,Total employment,24126.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.21
 2026-06-30,2026Q2,ITA,Italy,both,TOTAL,Total employment,24447.4,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",1.02
+2026-09-30,2026Q3,ITA,Italy,both,TOTAL,Total employment,24341.3,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",0.9
 2010-03-31,2010Q1,JPN,Japan,both,A,"Agriculture, forestry and fishing",2157.0,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-06-30,2010Q2,JPN,Japan,both,A,"Agriculture, forestry and fishing",2618.2,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",
 2010-09-30,2010Q3,JPN,Japan,both,A,"Agriculture, forestry and fishing",2613.7,"ILOSTAT EMP_TEMP_SEX_ECO_NB_Q (ISIC Rev.4 sections, grouped to A10)",

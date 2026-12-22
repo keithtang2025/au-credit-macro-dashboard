@@ -1553,3 +1553,5 @@ retrieved,series,period,value,change
 2026-12-21,credit_personal,2026-11-30,7.2,new
 2026-12-21,credit_total,2025-06-30,6.9,revised
 2026-12-21,credit_total,2026-11-30,8.0,new
+2026-12-22,asic_insolvencies,2026-11-30,1297.0,new
+2026-12-22,asic_insolvencies_12m,2026-11-30,14680.0,new

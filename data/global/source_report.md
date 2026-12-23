@@ -1,4 +1,4 @@
-# Global labour sources, run 2026-12-16 09:38 UTC
+# Global labour sources, run 2026-12-23 01:43 UTC
 
 | Source | OK | Rows | Detail |
 |---|---|---|---|
